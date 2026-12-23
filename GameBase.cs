@@ -30,7 +30,7 @@ public static class GameBase {
 		}
 	}
 	public static float PixelScale { get; private set; } = 3;
-	public static double updateTime = 1.0 / 120;
+	public static double updateTime = 1.0 / 60;
 	public static Vector2 ScreenOffset { get; private set; } = Vector2.Zero;
 
 	private static Vector2 gameSize = new(320, 180);
