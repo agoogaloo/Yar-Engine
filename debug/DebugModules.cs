@@ -17,7 +17,7 @@ public abstract class DebugModule {
 		font = f ?? DebugScreen.defaultFont;
 		fontSize = font.BaseSize * DebugScreen.fontScale;
 		configFolder ??= DebugScreen.configFolder;
-		generateConfig = SaveManager.GetData<bool>("generateConfig", DebugScreen.configFolder , "misc.config");
+		generateConfig = SaveManager.GetData<bool>("generateConfig",false, DebugScreen.configFolder , "misc.config");
 		name = GetType().Name;
 		configPath = configFolder + name + ".config";
 		Console.WriteLine(name + "fontsize:" + DebugScreen.fontScale + ", " + fontSize);

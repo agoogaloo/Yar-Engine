@@ -23,6 +23,7 @@ you can also just clone the [example project](https://github.com/agoogaloo/YarEn
    ```
    git submodule add https://github.com/agoogaloo/Yar-Engine
    git submodule update --init --recursive
+5. Create res/debug/misc.config for debug modules to save things to (or change the path to something that exists)
    ```
 6) Profit
 
